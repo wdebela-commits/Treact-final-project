@@ -655,36 +655,53 @@ svg.steps__grid {
 VALUES ↓
 
 */
+#values .container {
+  padding: 96px 0;
+}
 
 #values .row {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .values__description {
   width: 50%;
   padding: 32px 64px 32px 0;
-  box-sizing: border-box;
   text-align: left;
 }
-.values__img {
-  width: 50%;
-}
 
+#values .section__tag {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  color: #6415ff;
+  text-transform: uppercase;
+}
 #values .section__title {
   margin-top: 16px;
   margin-bottom: 32px;
   line-height: 1.25;
   text-align: left;
+  font-size: 48px;
+  font-weight: 900;
+  color: #243e63;
+  line-height: 1.25;
+}
+
+#values .purple {
+  color: #6415ff;
 }
 
 #values .section__para {
   text-align: left;
-  font-size: 18px;
   line-height: 1.625;
   color: #7c8ba1;
+  font-weight: 500;
 }
+
 .values__list {
   display: flex;
   justify-content: space-between;
@@ -693,6 +710,13 @@ VALUES ↓
 }
 
 .value {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  width: 50%;
+}
+
+.value__title {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -707,20 +731,28 @@ VALUES ↓
   align-items: center;
   background-color: #9ae6b4;
   background-color: #feb2b2;
+  flex-shrink: 0;
+}
+
+.values__img {
+  display: block;
+  max-width: 50%;
+  height: auto;
+}
+
+.value__name {
+  margin-left: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #243e63;
 }
 
 .value__para {
   margin-top: 16px;
+  font-size: 16px;
   line-height: 1.625;
   color: #718096;
-  font-size: 16px;
-}
-
-.value__name {
-  font-size: 20px;
-  font-weight: bold;
-  color: #243e63;
-  margin-left: 12px;
+  text-align: left;
 }
 
 .values__illustration {
@@ -730,20 +762,23 @@ VALUES ↓
   display: block;
 }
 
-.btn {
+#values .btn {
+  margin-top: 48px;
   background-color: #6415ff;
+  color: #ffffff;
   padding: 12px 32px;
   border: none;
-  border-radius: 500px;
+  border-radius: 9999px;
   font-size: 14px;
-  color: #fff;
-  font-weight: bold;
+  font-weight: 700;
   transition: all 300ms ease;
   cursor: pointer;
 }
 
-#values .btn {
-  margin-top: 48px;
+#values .btn:hover {
+  background-color: #5011cc;
+}
+
 
 /*
 
