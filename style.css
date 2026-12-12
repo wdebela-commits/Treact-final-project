@@ -806,6 +806,12 @@ section {
   color: #7c8ba1;
 }
 
+.value__img--wrapper i {
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900;
+  font-size: 20px;
+  color: inherit;
+}
 .values__list {
   display: flex;
   gap: 32px;
