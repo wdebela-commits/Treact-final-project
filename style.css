@@ -836,9 +836,18 @@ section {
 .value__img--wrapper {
   background-color: #9ae6b4;
 }
+.value:nth-child(1) .value__img--wrapper {
+  background-color: #9ae6b4;
+  color: #276749;
+}
 
 .value__img--wrapper {
   background-color: #feb2b2;
+}
+
+.value:nth-child(2) .value__img--wrapper {
+  background-color: #feb2b2;
+  color: #9b2c2c;
 }
 
 .value__name {
@@ -1159,7 +1168,7 @@ START / CALL TO ACTION ↓
   overflow: hidden;
   background-color: rgb(100, 21, 255);
   border-radius: 8px;
-  padding: 96px 0;
+  padding: 64px 0;
 }
 
 .row{
@@ -1171,12 +1180,13 @@ START / CALL TO ACTION ↓
   width: 100%;
   margin: 0 auto;
   max-width: 1024px;
-  padding: 0 32;
+  padding: 0 32px;
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   position: relative;
+  overflow: hidden;
   z-index: 2;
 }
 
@@ -1243,6 +1253,12 @@ START / CALL TO ACTION ↓
 .start__button:nth-child(1):hover {
   background-color: #e53e3e;
 }
+#start svg {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  pointer-events: none;
+}
 
 /* "Contact Us" Outlined Button */
 .start__button:nth-child(2) {
@@ -1282,6 +1298,7 @@ footer {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  width: 100%;
 }
 
 .footer__column {
@@ -1327,7 +1344,11 @@ footer {
   background: rgb(116, 44, 255);
 }
 
-
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 .footer__logo {
   display: flex;
   align-items: center;
@@ -1382,12 +1403,6 @@ a {
   text-decoration: none;
 }
 
-.footer__divider {
-  width: 100%;
-  height: 2px;
-  background-color: rgb(116, 44, 255);
-  margin: 64px 0;
-}
 .footer__blob--1,
 .footer__blob--2 {
   position: absolute;
