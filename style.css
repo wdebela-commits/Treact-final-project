@@ -1170,6 +1170,15 @@ TESTIMONIALS ↓
 .testimonial__profile {
   display: flex;
   align-items: center;
+  gap: 12px;
+}
+
+.testimonial__img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
 }
 .testimonial__profile--img {
   width: 20%;
@@ -1747,7 +1756,7 @@ a {
     flex-direction: column;
     align-items: center;
   }
-  .testimonials__img {
+  .testimonial__img {
     height: 64px;
     width: 64px;
   }
