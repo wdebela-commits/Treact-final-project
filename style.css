@@ -1076,13 +1076,13 @@ TESTIMONIALS ↓
   justify-content: space-between;
 }
 
+.testimonials__img {
+  width: 50%;
+}
 .testeimonial__img {
   width: 80px;
   height: 80px;
   border-radius: 50%;
-}
-.testimonial__img {
-  width: 50%;
 }
 
 .testimonials__description {
@@ -1445,7 +1445,6 @@ footer {
   align-items: center;
   transition: all 300ms ease;
 }
-
 .footer__column--link:hover::after {
   opacity: 1;
 }
@@ -1742,6 +1741,15 @@ a {
   .testimonial__details {
     margin: 8px 0 0;
     text-align: center;
+  }
+
+  .testimonial__profile {
+    flex-direction: column;
+    align-items: center;
+  }
+  .testimonials__img {
+    height: 64px;
+    width: 64px;
   }
   .testimonial__buttons {
     margin-top: 32px;
